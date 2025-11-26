@@ -1,7 +1,6 @@
 import Link from "next/link";
 
 
-
 const Courses = async () => {
   const res = await fetch("http://localhost:5000/courses", {
     cache: "no-store",
