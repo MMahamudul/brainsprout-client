@@ -1,0 +1,40 @@
+
+[
+  {
+    "image": "https://i.ibb.co/Y4vSwgqR/full-stack.webp",
+    "title": "Full-Stack Web Development",
+    "short_description": "Learn HTML, CSS, JavaScript, and backend skills to build full modern websites…",
+    "price": 129
+  },
+  {
+    "image": "https://i.ibb.co/VYXCVgB0/Python-101.png",
+    "title": "Python Programming 101",
+    "short_description": "A beginner-friendly Python course covering variables, loops, functions, and projects…",
+    "price": 89
+  },
+  {
+    "image": "https://i.ibb.co/ndT52rN/graphic-design.jpg",
+    "title": "Graphic Design Mastery",
+    "short_description": "Master design principles and tools like Photoshop & Illustrator with practical exercises…",
+    "price": 149
+  },
+  {
+    "image": "https://i.ibb.co/C3NF4LKp/Digital-marketing.webp",
+    "title": "Digital Marketing Essentials",
+    "short_description": "Learn SEO, content marketing, ads, and analytics to grow brands effectively…",
+    "price": 99
+  },
+  {
+    "image": "https://i.ibb.co/FdMFwjT/machine-learning.webp",
+    "title": "Machine Learning for Beginners",
+    "short_description": "Start with data processing, visualization, and beginner-level machine learning models…",
+    "price": 199
+  },
+  {
+    "image": "https://i.ibb.co/mrX2QNDH/UI.jpg",
+    "title": "UI/UX Design Fundamentals",
+    "short_description": "Understand user experience, wireframing, and prototyping to create better interfaces…",
+    "price": 119
+  }
+]
+
